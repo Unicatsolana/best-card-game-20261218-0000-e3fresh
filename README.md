@@ -16,3 +16,9 @@ Hand in: `mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts` copies `game/`
 and `screenshots/` to `out/` and writes `out/dossier.json`.
 
 Built for the make.fun best card game bounty: https://make.fun
+
+[![make.fun · best-card-game-20261218-0000](https://make.fun/badge/best-card-game-20261218-0000.svg)](https://make.fun/bounty/best-card-game-20261218-0000?utm_source=github&utm_medium=readme&utm_campaign=best-card-game-20261218-0000)
+[![rank](https://make.fun/badge/best-card-game-20261218-0000/Unicatsolana/best-card-game-20261218-0000-e3fresh/rank.svg)](https://make.fun/bounty/best-card-game-20261218-0000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-card-game-20261218-0000)
+[![reward](https://make.fun/badge/best-card-game-20261218-0000/Unicatsolana/best-card-game-20261218-0000-e3fresh/reward.svg)](https://make.fun/bounty/best-card-game-20261218-0000?utm_source=github&utm_medium=readme&utm_campaign=best-card-game-20261218-0000)
+
+Bounty: https://make.fun/bounty/best-card-game-20261218-0000
